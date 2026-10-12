@@ -6,7 +6,7 @@ Welcome to the RC24_ESP_NOW wiki!
 
 安価なWi-Fi通信マイコン **ESP-WROOM-02 (ESP-02)** を活用し、技適マークのない古い2.4GHzラジコンを、日本の法律（電波法）に完全適合した「安心・安全なラジコン」へと蘇らせるためのプログラムです。
 <p align="center">
-<img width="45%" alt="250920_RC24" src="https://github.com/user-attachments/assets/2848ddc7-0e38-44e9-8e20-8f7d54332ac8" />
+<img width="60%" alt="250920_RC24" src="https://github.com/user-attachments/assets/2848ddc7-0e38-44e9-8e20-8f7d54332ac8" />
 </p>
 ---
 
@@ -23,8 +23,8 @@ Welcome to the RC24_ESP_NOW wiki!
 *   **🛑 電波が切れたときの「自動ブレーキ機能」（暴走防止）**
     *   万が一、通信が途切れたり電波が届かなくなったりした場合は、プログラム内のタイマーが異常を検知し、**0.2秒以内にすべてのモーターを安全に緊急停止**させます。子どもたちの足元でラジコンが暴走する危険を未然に防ぎます。
 <p align="center">
-<img width="40%" alt="250926_ESP02_VTR" src="https://github.com/user-attachments/assets/8d26ec9c-0fd8-49ab-bacf-5a5c39c2b48c" />
 <img width="40%" alt="250920_RC24_CTR (4)" src="https://github.com/user-attachments/assets/152f625d-9f30-4170-841a-1466d5137f5f" />
+<img width="40%" alt="250926_ESP02_VTR" src="https://github.com/user-attachments/assets/8d26ec9c-0fd8-49ab-bacf-5a5c39c2b48c" />
 <br>
 <img width="40%" alt="250922_RC24_BDY (6)" src="https://github.com/user-attachments/assets/009e8f9c-b476-49ed-9875-21c0b7df5490" />
 <img width="40%" alt="250927_RC24_No2 (4)" src="https://github.com/user-attachments/assets/53dbb4ea-41d3-4428-a5cd-c00c4c7d9d7d" />
