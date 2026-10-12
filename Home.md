@@ -71,7 +71,8 @@ Welcome to the RC24_ESP_NOW wiki!
 <img width="40%" alt="250920_RC24_CTR (2)" src="https://github.com/user-attachments/assets/31204058-d2ee-49a4-8827-f2ee287ff22a" />
 <img width="40%" alt="250922_RC24_BDY (2)" src="https://github.com/user-attachments/assets/ab47b118-2cfa-4d05-a44c-23b41224e521" />
 <br>
-[<img width="60%" alt="RC24_ESP02_cost" src="https://github.com/user-attachments/assets/ee56452a-367a-486e-b06e-00c501b19af4" />
-（CTRL+クリックで拡大表示）](https://github.com/user-attachments/files/33358792/RC24_ESP02_cost.pdf)
+<img width="60%" alt="RC24_ESP02_cost" src="https://github.com/user-attachments/assets/ee56452a-367a-486e-b06e-00c501b19af4" />
+<br>
+[（CTRL+クリックで拡大表示）](https://github.com/user-attachments/files/33358792/RC24_ESP02_cost.pdf)
 </p>
 
