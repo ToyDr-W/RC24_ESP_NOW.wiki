@@ -57,7 +57,7 @@ Welcome to the RC24_ESP_NOW wiki!
 </p>
 
 *   👉 **おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ）**
-    *   [技適マークなしのラジコンを、適法に基づき修理・改造 ↗](https://blog.canpan.info/charts/archive/491)
+    *   [「技適マークなし」のラジコンを、適法に治療する方法 ↗](https://blog.canpan.info/charts/archive/491)
 <p align="center">
 <img width="40%" alt="250920_RC24_CTR (2)" src="https://github.com/user-attachments/assets/31204058-d2ee-49a4-8827-f2ee287ff22a" />
 <img width="40%" alt="250922_RC24_BDY (2)" src="https://github.com/user-attachments/assets/ab47b118-2cfa-4d05-a44c-23b41224e521" />
