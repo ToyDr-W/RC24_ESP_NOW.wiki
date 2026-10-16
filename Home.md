@@ -71,7 +71,7 @@ Welcome to the RC24_ESP_NOW wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/3/31 汎用駆動の機能追加。
 
 </details>
 
