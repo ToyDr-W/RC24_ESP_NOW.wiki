@@ -65,6 +65,18 @@ Welcome to the RC24_ESP_NOW wiki!
 
 ---
 
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 本リポジトリの更新情報
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
+
+</details>
+
+---
+
 ## 📄 参考文献・リンク
 
 具体的な配線パターンや、元基板からメインICを取り外す際の臨床テクニックについては、以下の解説ブログを併せてご参照ください。
