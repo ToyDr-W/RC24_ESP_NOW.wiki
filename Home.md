@@ -51,6 +51,8 @@ Welcome to the RC24_ESP_NOW wiki!
 <br>
 <img width="40%" alt="250922_RC24_BDY (6)" src="https://github.com/user-attachments/assets/009e8f9c-b476-49ed-9875-21c0b7df5490" />
 <img width="40%" alt="250927_RC24_No2 (4)" src="https://github.com/user-attachments/assets/53dbb4ea-41d3-4428-a5cd-c00c4c7d9d7d" />
+<br>
+<img width="60%" alt="RC24_ESP02_cost" src="https://github.com/user-attachments/assets/ee56452a-367a-486e-b06e-00c501b19af4" />
 </p>
 
 ---
@@ -81,7 +83,5 @@ Welcome to the RC24_ESP_NOW wiki!
 <p align="center">
 <img width="40%" alt="250920_RC24_CTR (2)" src="https://github.com/user-attachments/assets/31204058-d2ee-49a4-8827-f2ee287ff22a" />
 <img width="40%" alt="250922_RC24_BDY (2)" src="https://github.com/user-attachments/assets/ab47b118-2cfa-4d05-a44c-23b41224e521" />
-<br>
-<img width="60%" alt="RC24_ESP02_cost" src="https://github.com/user-attachments/assets/ee56452a-367a-486e-b06e-00c501b19af4" />
 </p>
 
