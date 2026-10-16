@@ -9,7 +9,8 @@ Welcome to the RC24_ESP_NOW wiki!
 <img width="60%" alt="250920_RC24" src="https://github.com/user-attachments/assets/2848ddc7-0e38-44e9-8e20-8f7d54332ac8" />
 </p>
 
-*※安価でも品薄のESP-02のほか、入手容易なESP32-C3-WROOM-02でも使えるように、両方のスケッチを同梱しています。*
+*※安価なESP-02のほか、入手容易なESP32-C3-WROOM-02でも使えるように、両方のスケッチを同梱しています。
+なお私の開発環境は Arduino IDE 2.3.10、esp32ボードは v3.2.1にダウングレードしています。*
 
 ---
 
