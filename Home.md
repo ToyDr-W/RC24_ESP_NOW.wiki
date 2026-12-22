@@ -92,6 +92,8 @@ Welcome to the RC24_ESP_NOW wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/12/23**: ESP-02 コントローラー側（`RC24_ESP02_CTR_REV`）のモード切替SWをオリジナル回路と同じ **11番ピン（IO3 / RXD）** へ修正し、ブート時の起動不具合を解消。Arduino IDE ボード設定ガイドを追記。
+
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/3/31 汎用駆動の機能追加。
 
 </details>
