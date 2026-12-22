@@ -132,7 +132,7 @@ Welcome to the RC24_ESP_NOW wiki!
 | :--- | :--- | :--- |
 | **Board（ボード）** | `Generic ESP8266 Module` | ESP-WROOM-02 共通 |
 | **Crystal Frequency** | `26 MHz` | 変更不可（40MHzにすると動作しません） |
-| **Flash Size** | `4MB (FS:2MB OTA:~1019KB)` | **N4（4MB版）**推奨（※1MB版は `1MB (FS:64KB OTA:~470KB)`） |
+| **Flash Size** | `4MB (FS:2MB OTA:~1019KB)` | **N4（4MB版）** 推奨（※1MB版は `1MB (FS:64KB OTA:~470KB)`） |
 | **Flash Mode** | `DOUT (compatible)` | 書き込み失敗・起動不能を防ぐ安全設定 |
 | **Reset Method** | `no dtr (aka ck)` | 手動の `[BOOT SW]` / `[RESET SW]` 操作時に選択 |
 | **Erase Flash** | `Sketch + WiFi Settings` | 過去のWi-Fi設定残留による通信トラブル防止 |
