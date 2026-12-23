@@ -143,3 +143,17 @@ Welcome to the RC24_ESP_NOW wiki!
 | **Erase Flash** | `Sketch + WiFi Settings` | 過去のWi-Fi設定残留による通信トラブル防止 |
 | **CPU Frequency** | `80 MHz` | 標準クロック（省電力・安定動作） |
 
+## 🛠 Arduino IDE Board Settings (for ESP-WROOM-02-N4)
+
+After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as follows before uploading:
+
+| Item | Setting | Notes |
+| :--- | :--- | :--- |
+| **Board** | `Generic ESP8266 Module` | Common setting for ESP-WROOM-02 |
+| **Crystal Frequency** | `26 MHz` | Do not change (will not work at 40 MHz) |
+| **Flash Size** | `4MB (FS:2MB OTA:~1019KB)` | Recommended for **N4 (4MB)** (*Use `1MB (FS:64KB OTA:~470KB)` for 1MB models*) |
+| **Flash Mode** | `DOUT (compatible)` | Safe setting to prevent upload failures and boot issues |
+| **Reset Method** | `no dtr (aka ck)` | Select when using manual `[BOOT SW]` / `[RESET SW]` buttons |
+| **Erase Flash** | `Sketch + WiFi Settings` | Prevents connection issues caused by leftover Wi-Fi credentials |
+| **CPU Frequency** | `80 MHz` | Standard clock (power-saving and stable operation) |
+
