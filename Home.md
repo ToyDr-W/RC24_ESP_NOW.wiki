@@ -179,5 +179,11 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 <img width="60%" alt="3_RC24_ESP02_Wiring_Diagram" src="https://github.com/user-attachments/assets/cbe83da1-9ead-4413-be4f-1a08a8e665ea" />
 </p>
 
+## 📐 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
+
+### 1. Body Side (Receiver / BDY) Replacement Schematic
+### 2. Controller Side (Transmitter / CTR) Replacement Schematic
+### 3. ESP-WROOM-02 Programming Wiring Diagram
+
 </details>
 
