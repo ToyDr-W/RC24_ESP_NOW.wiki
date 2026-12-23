@@ -167,12 +167,12 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 
 ### １．車体側（受信機 / BDY）換装用回路図
 <p align="center">
-<img width="60%" alt="1_RC24_ESP02_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/d34eade3-7288-4f15-9bf7-d85487401293" />
+<img width="60%" alt="1_RC24_ESP02_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/2a4a3521-f442-4336-b181-231a85be27ff" />
 </p>
 
 ### ２．コントローラー側（送信機 / CTR）換装用回路図
 <p align="center">
-<img width="60%" alt="2_RC24_ESP02_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/190ec8b9-714a-45f4-91e5-19a389f400cf" />
+<img width="60%" alt="2_RC24_ESP02_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/b6c7231f-761f-4108-ab2a-bbd29d9f8e9d" />
 </p>
 
 ### ３．ESP-WROOM-02 書き込み配線図
