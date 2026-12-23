@@ -157,3 +157,21 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 | **Erase Flash** | `Sketch + WiFi Settings` | Prevents connection issues caused by leftover Wi-Fi credentials |
 | **CPU Frequency** | `80 MHz` | Standard clock (power-saving and stable operation) |
 
+## 🧪 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
+※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
+
+<details>
+<summary><b>📐 改訂版 回路図・配線図（3点）を表示する / Click to view revised schematics</b></summary>
+
+### １．車体側（受信機 / BDY）換装用回路図
+<img width="40%" alt="1_RC24_ESP02_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/d34eade3-7288-4f15-9bf7-d85487401293" />
+
+### ２．コントローラー側（送信機 / CTR）換装用回路図
+<img width="40%" alt="2_RC24_ESP02_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/190ec8b9-714a-45f4-91e5-19a389f400cf" />
+
+### ３．ESP-WROOM-02 書き込み配線図
+<img width="40%" alt="3_RC24_ESP02_Wiring_Diagram" src="https://github.com/user-attachments/assets/cbe83da1-9ead-4413-be4f-1a08a8e665ea" />
+
+</details>
+
