@@ -158,7 +158,7 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 | **CPU Frequency** | `80 MHz` | Standard clock (power-saving and stable operation) |
 
 ## 🧪 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
- 📐 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
+ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
 ※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
 
