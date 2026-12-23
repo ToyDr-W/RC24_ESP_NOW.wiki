@@ -100,6 +100,11 @@ Welcome to the RC24_ESP_NOW wiki!
 
 </details>
 
+### 📄 Repository Update History (Change Log)
+
+- **2026/12/23**: **v1.1.0-beta.1** Added three updated schematics/wiring diagrams for the ESP-02 revised version (`RC24_ESP02_REV`: 1. Body/Receiver, 2. Controller/Transmitter, 3. Programming Wiring). Fixed the controller mode switch pin from IO2 to **Pin 11 (IO3 / RXD)** to match the original circuit and prevent boot failures. Added the Arduino IDE board configuration guide.
+- **2026/12/22**: **v1.1.0-beta.1** Added beta sketches, circuit schematics, and adjustment manuals for the revised ESP-02, ESP32-C3, and ESP8684 versions.
+
 ---
 
 ## 📄 参考文献・リンク
