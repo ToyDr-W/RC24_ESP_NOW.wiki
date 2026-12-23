@@ -38,11 +38,11 @@ Welcome to the RC24_ESP_NOW wiki!
 
 | フォルダ・ファイル名 | 内容 |
 | :--- | :--- |
-| `RC24NOW/` | ESP-02用のソースコード / ファームウェア |
-| `RC24NOW32/` | ESP32-C3用のソースコード / ファームウェア |
-| `Circuit_Schematic/` | 電子回路図データ |
-| `PCB_Layout/` | 基板レイアウト（ユニバーサル基板） |
-| `ドキュメント/` | 部品データシートなどの参考資料 |
+| `RC24NOW/` | ESP-02用のソースコード / ファームウェア (Source code & firmware for ESP-02) |
+| `RC24NOW32/` | ESP32-C3用のソースコード / ファームウェア (Source code & firmware for ESP32-C3) |
+| `Circuit_Schematic/` | 電子回路図データ (Circuit schematics & wiring diagrams) |
+| `PCB_Layout/` | 基板レイアウト（ユニバーサル基板） (Perfboard / PCB layouts) |
+| `ドキュメント/` | 部品データシートなどの参考資料 (Datasheets & reference documents) |
 | `２．４ＧＨｚラジコン用ファームウェア（ＥＳＰ０２）画像/` | ESP-02に関する画像・写真素材 |
 | `２．４ＧＨｚラジコン用ファームウェア（ＥＳＰ３２－Ｃ３）画像/` | ESP32-C3に関する画像・写真素材 |
 | 他のファイル | プロジェクトのブログ関連、画像・資料 |
