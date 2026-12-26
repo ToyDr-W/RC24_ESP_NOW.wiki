@@ -236,7 +236,7 @@ ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 ※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。
 改訂版ピン配置は、オリジナル版と一部GPIOが異なります。
 
-安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
+安定稼働実績のある従来版は、上の[&#9658; 「参考文献・リンク」 &#8599;](https://tutujith.blog.fc2.com/blog-entry-1029.html) 内のオリジナル回路図をご参照ください。
 
 <details>
 <summary><b>📐 ESP02改訂版 回路図・配線図（3点）を表示する / Click to view revised schematics</b></summary>
@@ -305,7 +305,7 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 ※現在フィールドテスト中の改訂版（ `RC24_ESP32C3_BDY_REV` / `RC24_ESP32C3_CTR_REV` ）用図面です。
 改訂版ピン配置は、オリジナル版と一部GPIOが異なります。
 
-安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル開発者のブログから回路図をご参照ください。
+安定稼働実績のある従来版は、上の[&#9658; 「参考文献・リンク」 &#8599;](https://tutujith.blog.fc2.com/blog-entry-1030.html) 内のオリジナル開発者のブログから回路図をご参照ください。
 
 <details>
 <summary><b>📐 ESP32C3改訂版 回路図・配線図（3点）を表示する / Click to view ESP32C3 Revised schematics</b></summary>
