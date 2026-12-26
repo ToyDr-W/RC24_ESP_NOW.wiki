@@ -249,6 +249,8 @@ Arduino IDE の一覧に「ESP8684」という名前は出てこないため、�
 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
 ※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。
+改訂版ピン配置は、オリジナル版と一部GPIOが異なります。
+
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
 
 <details>
@@ -316,6 +318,8 @@ Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`1
 ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂版（ `RC24_ESP32C3_BDY_REV` / `RC24_ESP32C3_CTR_REV` ）用図面です。
+改訂版ピン配置は、オリジナル版と一部GPIOが異なります。
+
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル開発者のブログから回路図をご参照ください。
 
 <details>
