@@ -101,13 +101,13 @@ Welcome to the RC24_ESP_NOW wiki!
 - **2026/11/16**: v1.0.1 本リポジトリへ登録時の `初版wikiページ` を別名で `wiki/v1.0.0_Proto` として作成 
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版） 2026/3/31 汎用駆動の機能追加。
 
-</details>
-
 ### 📄 Repository Update History (Change Log)
 
 - **2026/12/26**: v1.1.0-beta.2 **Updated the firmware and finalized all three schematics/wiring diagrams for the ESP8684 version (`RC24_ESP8684_BDY` / `CTR`)**. Implemented strict pairing management on the receiver (locking the first controller's MAC address in RAM, ignoring other transmitters, 200ms failsafe stop, and auto-unpairing after 3 seconds of signal loss to resume broadcasting). Optimized the transmitter's proportional control curve for narrow-angle toy RC sticks using a **2.2kΩ** series voltage-divider resistor, and standardized all ground symbols, pin annotations, and wiring layouts across the three schematics.
 - **2026/12/23**: **v1.1.0-beta.1** Added three updated schematics/wiring diagrams for the ESP-02 revised version (`RC24_ESP02_REV`: 1. Body/Receiver, 2. Controller/Transmitter, 3. Programming Wiring). Fixed the controller mode switch pin from IO2 to **Pin 11 (IO3 / RXD)** to match the original circuit and prevent boot failures. Added the Arduino IDE board configuration guide.
 - **2026/12/22**: **v1.1.0-beta.1** Added beta sketches, circuit schematics, and adjustment manuals for the revised ESP-02, ESP32-C3, and ESP8684 versions.
+
+</details>
 
 ---
 
