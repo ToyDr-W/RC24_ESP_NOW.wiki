@@ -175,7 +175,7 @@ Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 #### 1. 事前のパッケージ準備（初回のみ）
 1. Arduino IDE のメニューから **「ファイル」→「基本設定」** を開き、「追加のボードマネージャのURL」に以下が登録されていることを確認します。
    ```text
-   https://github.io
+   https://espressif.github.io/arduino-esp32/package_esp32_index.json
    ```
 2. **「ツール」→「ボード」→「ボードマネージャ」** を開き、`esp32`（by Espressif Systems）の **バージョン 3.0.0 以降** をインストールします（※古い v2.x 系では ESP32-C2 が選択できず、スケッチもコンパイルエラーになります）。
 
