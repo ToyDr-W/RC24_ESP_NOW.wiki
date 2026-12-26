@@ -169,7 +169,7 @@ Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 ※**ESP8684-WROOM-02C** の中身は **ESP32-C2** チップです。Arduino IDE の一覧に「ESP8684」という名前は出てこないため、必ず以下の設定を行ってください。
 
 <details>
-<summary><b>▶ ⚙️ ESP8684 (ESP32-C2) 用のボードマネージャー・書き込み設定を表示する</b></summary>
+<summary><b>⚙️ ESP8684 (ESP32-C2) 用のボードマネージャー・書き込み設定を表示する</b></summary>
 
 #### 1. 事前のパッケージ準備（初回のみ）
 1. Arduino IDE のメニューから **「ファイル」→「基本設定」** を開き、「追加のボードマネージャのURL」に以下が登録されていることを確認します。
@@ -232,7 +232,7 @@ ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 ※現在フィールドテスト中のベータ版（ `RC24_ESP8684_BDY` / `RC24_ESP8684_CTR` ）用図面です。Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`115200`** を選択して書き込んでください。
 
 <details>
-<summary><b> 📐 ESP8684版 回路図・配線図（3点）を表示する / Click to view ESP8684 schematics</b></summary>
+<summary><b>📐 ESP8684版 回路図・配線図（3点）を表示する / Click to view ESP8684 schematics</b></summary>
 
 #### 1. 車体側（受信機 / BDY）換装用回路図
 <p align="center">
@@ -260,7 +260,7 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル開発者のブログから回路図をご参照ください。
 
 <details>
-<summary><b> 📐 ESP32C3改訂版 回路図・配線図（3点）を表示する / Click to view ESP32C3 Revised schematics</b></summary>
+<summary><b>📐 ESP32C3改訂版 回路図・配線図（3点）を表示する / Click to view ESP32C3 Revised schematics</b></summary>
 
 #### 1. 車体側（受信機 / BDY）換装用回路図
 <p align="center">
