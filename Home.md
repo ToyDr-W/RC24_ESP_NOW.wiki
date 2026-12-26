@@ -146,23 +146,28 @@ Welcome to the RC24_ESP_NOW wiki!
 <img width="40%" alt="250922_RC24_BDY (2)" src="https://github.com/user-attachments/assets/ab47b118-2cfa-4d05-a44c-23b41224e521" />
 </p>
 
-### 📦 事前のボードパッケージ（ビルド済みライブラリ）準備【重要】
+---
 
-ESP32-C3 / ESP8684 (ESP32-C2) や ESP-WROOM-02 用のスケッチをコンパイルするには、事前に Arduino IDE のボードマネージャーから各マイコン用のビルド済みライブラリ（コアパッケージ）をインストールしておく必要があります。
+#### 1. 事前の専用ライブラリ準備（初回のみ）
+**ESP8684-WROOM-02C（ESP32-C2）** は Arduino IDE 公式のボードマネージャでは標準非表示（未サポート扱い）です。
+以下の手順で専用ライブラリを導入してください（詳細は `document/` 内の **『ESP32-C2 (ESP8684) 用 Arduino IDE 開発環境の構築ガイド』** を参照）。
 
-#### 1. ESP32-C3 / ESP8684 (ESP32-C2) 用（`esp32` パッケージ）
-* **推奨バージョン**: **v3.2.1**（v3.0.0 以降が必要／※最新版でコンパイルエラーが出る場合は `3.2.1` を選択してください）
-* **公式リリースページ**: [espressif/arduino-esp32 Releases (GitHub)](https://github.com/espressif/arduino-esp32/releases "espressif arduino-esp32 releases")
-* **ボードマネージャー用URL**:
-  `https://github.io/arduino-esp32/package_esp32_index.json`
+1. **「ツール」→「ボード」→「ボードマネージャ」** を開き、`esp32`（by Espressif Systems）の **バージョン `3.3.12` 専用** をインストールします（※`3.2.1` など他バージョンでは `bootloader_dio_60m.elf does not exist` エラーになります）。
+2. 本リポジトリの **Releases ページ**（`https://github.com/ToyDr-W/RC24_ESP_NOW/releases`）からビルド済みライブラリ（`esp32c2-libs-3.3.12.zip`）をダウンロード・解凍します。
+3. 解凍した中身を `%LOCALAPPDATA%\Arduino15\packages\esp32\tools\esp32c2-libs\3.3.12` 直下に配置します。
+4. `%LOCALAPPDATA%\Arduino15\packages\esp32\hardware\esp32\3.3.12\boards.txt` を開き、`esp32c2.hide=true` の行頭に `#` を付けてコメントアウト（`# esp32c2.hide=true`）して保存します。
 
-#### 2. ESP-WROOM-02 用（`esp8266` パッケージ）
-* **推奨バージョン**: **v3.1.2** 以降
-* **公式リリースページ**: [esp8266/Arduino Releases (GitHub)](https://github.com/esp8266/Arduino/releases)
-* **ボードマネージャー用URL**:
-  `http://esp8266.com/stable/package_esp8266com_index.json`
+#### 2. ツールメニューの推奨設定一覧
+Arduino IDE を再起動したあと、上部の **「ツール」** メニューを以下の通り設定してください。
 
-> 💡 **導入手順のヒント**: Arduino IDE のメニュー **「ファイル」→「基本設定」** の「追加のボードマネージャのURL」に上記URLを登録したあと、**「ツール」→「ボード」→「ボードマネージャ」** から検索してバージョンを指定しインストールしてください。
+| 設定項目 | 設定値 | 備考・注意点 |
+| :--- | :--- | :--- |
+| **ボード (Board)** | **`ESP32C2 Dev Module`** | **【重要】**「ESP8684」ではなく「ESP32C2」を選択 |
+| **Upload Speed** | **`115200`** | 手作り書き込み基板での通信エラーを防ぐため推奨 |
+| **Flash Frequency** | **`60MHz`** | 構築ガイド推奨設定 |
+| **Flash Mode** | **`DIO`** | **【推奨】** QIOよりも互換性・安定性が高く、確実な書き込みが可能 |
+| **Flash Size** | **`2MB (16Mb)`** | お手持ちのモジュール容量に合わせる（ESP8684-WROOM-02C は 2MB） |
+| **Partition Scheme** | **`Minimal (1.3MB APP/700KB SPIFFS)`** | プログラム領域を確保するため選択 |
 
 ## 🛠 Arduino IDE ボード設定（ESP-WROOM-02-N4 用）
 
