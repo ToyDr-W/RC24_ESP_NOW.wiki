@@ -40,9 +40,9 @@ Welcome to the RC24_ESP_NOW wiki!
 | :--- | :--- |
 | `RC24NOW/` | ESP-02用のソースコード / ファームウェア（従来安定版） |
 | `RC24NOW32/` | ESP32-C3用のソースコード / ファームウェア（従来安定版） |
-| `RC24_ESP02_BDY_REV2/`<br>`RC24_ESP02_CTR_REV2/` | **ESP-02 改訂2版（ベータ版・最新推奨）**のソースコード |
-| `RC24_ESP32C3_BDY_REV2/`<br>`RC24_ESP32C3_CTR_REV2/` | **ESP32-C3 改訂2版（ベータ版・最新推奨）**のソースコード |
-| `RC24_ESP8684_BDY/`<br>`RC24_ESP8684_CTR/` | **ESP8684-WROOM-02C用（ベータ版）**のソースコード |
+| `RC24_ESP02_BDY_REV2/`<br>`RC24_ESP02_CTR_REV2/` | **ESP-02 改訂2版（ベータ版・最新推奨）** のソースコード |
+| `RC24_ESP32C3_BDY_REV2/`<br>`RC24_ESP32C3_CTR_REV2/` | **ESP32-C3 改訂2版（ベータ版・最新推奨）** のソースコード |
+| `RC24_ESP8684_BDY/`<br>`RC24_ESP8684_CTR/` | **ESP8684-WROOM-02C用（ベータ版）** のソースコード |
 | `RC24_ESP02_BDY_REV/`<br>`RC24_ESP02_CTR_REV/` | ESP-02 改訂初版（旧検証版）のソースコード |
 | `RC24_ESP32C3_BDY_REV/`<br>`RC24_ESP32C3_CTR_REV/` | ESP32-C3 改訂初版（旧検証版）のソースコード |
 | `Circuit_Schematic/` | 電子回路図・書き込み配線図データ（REV / REV2 共通使用可） |
