@@ -167,7 +167,6 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 
 ※**ESP8684-WROOM-02C** の中身は **ESP32-C2** チップです。
-
 Arduino IDE の一覧に「ESP8684」という名前は出てこないため、必ず以下の設定を行ってください。
 
 <details>
@@ -225,8 +224,8 @@ ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 </p>
 
 </details>
-### 🧪 ESP02改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 
+### 🧪 ESP02改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 ESP-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂2版（`RC24_ESP02_REV2`）は、ハードウェア（回路・配線）は上記の改訂版（`RC24_ESP02_REV`）図面のまま、一切変更することなくそのまま使用できます。
@@ -294,7 +293,6 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 </details>
 
 #### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
-
 ESP32-C3-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂2版（ `RC24_ESP32C3_BDY_REV2` / `RC24_ESP32C3_CTR_REV2` ）は、ハードウェア（回路・配線）は上記の改訂版（`RC24_ESP32C3_REV`）図面のまま、一切変更することなくそのまま使用できます。
