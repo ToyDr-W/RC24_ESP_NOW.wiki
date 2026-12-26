@@ -188,7 +188,7 @@ ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
 ---
 
-## 🧪 ESP8684-WROOM-02C (ESP32-C2) 版 回路図・書き込み配線図【検証中】
+## 🧪 ESP8684-WROOM-02C (ESP32-C2) 版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 
 ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 
