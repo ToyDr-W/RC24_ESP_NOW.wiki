@@ -176,6 +176,24 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 
 ---
 
+### 💻 Arduino IDE ツールメニュー推奨設定（ESP32-C3-WROOM-02 用）
+Arduino IDE Board Settings (for ESP32-C3-WROOM-02)
+
+書き込み前に、Arduino IDE 上部の **「ツール」** メニューを以下の通り設定してください。
+
+| 設定項目 | 設定値 | 備考・注意点 |
+| :--- | :--- | :--- |
+| **ボード (Board)** | **`SP32C3 Dev Module`** | **【重要】**「esp32」の中から「ESP32C3」を選択します |
+| **Upload Speed** | **`115200`** | 手作り書き込み基板や配線での通信エラーを防ぐため低速・安定に設定 |
+| **Flash Mode** | **`DIO`** | 同上、これを標準設定とする |
+| **Flash Size** | **`2MB (16Mb)`** または **`4MB (32Mb)`** | お手持ちのモジュールの容量に合わせて選択（通常 2MB で動作可） |
+| **Partition Scheme** | **`Default` (または `Minimal SPIFFS`)** | プログラム領域が不足する場合は Minimal SPIFFS 等を選択 |
+| **USB CDC On Boot** | **`Disabled`** | 外付け USB-シリアル変換器（TXD/RXD）でシリアルモニタを見るため無効化 |
+
+</details>
+
+---
+
 ### 💻 Arduino IDE ボードマネージャー設定（ESP8684-WROOM-02C / ESP32-C2 用）
 Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 
