@@ -94,8 +94,9 @@ Welcome to the RC24_ESP_NOW wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/12/26**: v1.1.0-beta.2 **ESP8684版（`RC24_ESP8684_BDY` / `CTR`）のプログラムおよび換装用回路図3点（決定版）を大幅刷新**。車体側の厳密なペアリング管理（最初の送信機MAC固定・他者無視・200ms無通信全停止・3秒無通信での相手固定解除＆再ブロードキャスト復帰）を実装。コントローラー側はトイラジコン特有の狭角スティック特性に合わせ、直列分圧抵抗を **2.2kΩ** へ見直しスケッチの計算式を最適化。あわせて回路図3点（車体・コントローラー・書き込み配線）のGND記号統一・配線分離・定数確定を実施。
-- **2026/12/23**: v1.1.0-beta.1 ESP02改訂版（`RC24_ESP02_REV`）の換装用回路図3点（1.車体側 / 2.コントローラー側 / 3.書き込み配線図）を追加。コントローラー側のモード切替SWをオリジナル回路と同じ **11番ピン（IO3 / RXD）** へ修正し、Arduino IDE ボード設定ガイドを追記。
+- **2026/12/27**: **v1.1.0-beta.4** **ESP32-C3 改訂2版（`RC24_ESP32C3_BDY_REV2` / `CTR_REV2`）および ESP-02 改訂2版（`RC24_ESP02_BDY_REV2` / `CTR_REV2`）を追加**。ESP8684版で確立した最新仕様（車体側の厳密な相手MAC固定・200ms無通信安全停止・3秒無通信での自動ペアリング解除復帰、送信機側の4回平均フィルタおよび狭角スティック＋直列分圧抵抗対応カーブ、Hブリッジ貫通電流防止）を全機種へ横展開。あわせて各デバイス専用の電源監視・スティック調整マニュアルを整備。
+- **2026/12/26**: v1.1.0-beta.3 **ESP8684版（`RC24_ESP8684_BDY` / `CTR`）のプログラムおよび換装用回路図3点（決定版）を大幅刷新**。車体側の厳密なペアリング管理（最初の送信機MAC固定・他者無視・200ms無通信全停止・3秒無通信での相手固定解除＆再ブロードキャスト復帰）を実装。コントローラー側はトイラジコン特有の狭角スティック特性に合わせ、直列分圧抵抗を **2.2kΩ** へ見直しスケッチの計算式を最適化。あわせて回路図3点（車体・コントローラー・書き込み配線）のGND記号統一・配線分離・定数確定を実施。
+- **2026/12/23**: v1.1.0-beta.2 ESP02改訂版（`RC24_ESP02_REV`）の換装用回路図3点（1.車体側 / 2.コントローラー側 / 3.書き込み配線図）を追加。コントローラー側のモード切替SWをオリジナル回路と同じ **11番ピン（IO3 / RXD）** へ修正し、Arduino IDE ボード設定ガイドを追記。
 - **2026/12/22**: v1.1.0-beta.1 ESP02改訂版・ESP32-C3改訂版・ESP8684版のベータ版スケッチ、回路図、調整マニュアルを追加
 - **2026/11/16**: v1.0.2 `専用wiki/Home` の内容をTOPページの `README` にも取込み集約して `README` を全面改修 
 - **2026/11/16**: v1.0.1 本リポジトリへ登録時の `初版wikiページ` を別名で `wiki/v1.0.0_Proto` として作成 
@@ -103,8 +104,9 @@ Welcome to the RC24_ESP_NOW wiki!
 
 ### 📄 Repository Update History (Change Log)
 
+- **2026/12/27**: **v1.1.0-beta.4** **Added revised 2nd beta firmware for ESP32-C3 (`RC24_ESP32C3_BDY_REV2` / `CTR_REV2`) and ESP-02 (`RC24_ESP02_BDY_REV2` / `CTR_REV2`)**. Backported the latest enhancements from the ESP8684 version to all platforms—including strict receiver MAC locking with 200ms failsafe stop and 3-second auto-unpair recovery, 4-sample ADC averaging with proportional curves optimized for narrow-angle toy RC sticks, and H-bridge shoot-through protection—along with device-specific adjustment manuals.
 - **2026/12/26**: v1.1.0-beta.2 **Updated the firmware and finalized all three schematics/wiring diagrams for the ESP8684 version (`RC24_ESP8684_BDY` / `CTR`)**. Implemented strict pairing management on the receiver (locking the first controller's MAC address in RAM, ignoring other transmitters, 200ms failsafe stop, and auto-unpairing after 3 seconds of signal loss to resume broadcasting). Optimized the transmitter's proportional control curve for narrow-angle toy RC sticks using a **2.2kΩ** series voltage-divider resistor, and standardized all ground symbols, pin annotations, and wiring layouts across the three schematics.
-- **2026/12/23**: **v1.1.0-beta.1** Added three updated schematics/wiring diagrams for the ESP-02 revised version (`RC24_ESP02_REV`: 1. Body/Receiver, 2. Controller/Transmitter, 3. Programming Wiring). Fixed the controller mode switch pin from IO2 to **Pin 11 (IO3 / RXD)** to match the original circuit and prevent boot failures. Added the Arduino IDE board configuration guide.
+- **2026/12/23**: **v1.1.0-beta.2** Added three updated schematics/wiring diagrams for the ESP-02 revised version (`RC24_ESP02_REV`: 1. Body/Receiver, 2. Controller/Transmitter, 3. Programming Wiring). Fixed the controller mode switch pin from IO2 to **Pin 11 (IO3 / RXD)** to match the original circuit and prevent boot failures. Added the Arduino IDE board configuration guide.
 - **2026/12/22**: **v1.1.0-beta.1** Added beta sketches, circuit schematics, and adjustment manuals for the revised ESP-02, ESP32-C3, and ESP8684 versions.
 
 </details>
