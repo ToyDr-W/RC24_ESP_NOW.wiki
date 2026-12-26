@@ -207,7 +207,7 @@ Arduino IDE の一覧に「ESP8684」という名前は出てこないため、�
 
 #### 1. 事前の専用ライブラリ準備（初回のみ）
 **ESP8684-WROOM-02C（ESP32-C2）** は Arduino IDE 公式のボードマネージャでは標準非表示（未サポート扱い）です。
-以下の手順で専用ライブラリを導入してください（詳細は `document/` 内の **『ESP32-C2 (ESP8684) 用 Arduino IDE 開発環境の構築ガイド』** を参照）。
+以下の手順で専用ライブラリを導入してください（詳細は `document/` 内の **[ESP8684_libs_Setup_Guide.pdf](https://github.com/ToyDr-W/RC24_ESP_NOW/blob/main/document/ESP8684_libs_Setup_Guide.pdf)** を参照）。
 
 1. **「ツール」→「ボード」→「ボードマネージャ」** を開き、`esp32`（by Espressif Systems）の **バージョン `3.3.12` 専用** をインストールします（※`3.2.1` など他バージョンでは `bootloader_dio_60m.elf does not exist` エラーになります）。
 2. 本リポジトリの **Releases ページ**（`https://github.com/ToyDr-W/RC24_ESP_NOW/releases`）からビルド済みライブラリ（`esp32c2-libs-3.3.12.zip`）をダウンロード・解凍します。
