@@ -184,3 +184,30 @@ ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
 </details>
 
+---
+
+### 🔧 ESP8684-WROOM-02C (ESP32-C2) 版 回路図・書き込み配線図【検証中】
+
+ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
+
+※現在フィールドテスト中のベータ版（ `RC24_ESP8684_BDY` / `RC24_ESP8684_CTR` ）用図面です。Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`115200`** を選択して書き込んでください。
+
+<details>
+<summary>▶ 📐 ESP8684版 回路図・配線図（3点）を表示する / Click to view ESP8684 schematics</summary>
+
+#### 1. 車体側（受信機 / BDY）換装用回路図
+<p align="center">
+<img width="60%" alt="1_RC24_ESP8684_BDY_Schematic" src="https://github.com/user-attachments/assets/3ff926b5-e0e5-433d-a59e-ca442908e425" />
+</p>
+
+#### 2. コントローラー側（送信機 / CTR）換装用回路図
+<p align="center">
+<img width="60%" alt="2_RC24_ESP8684_CTR_Schematic" src="https://github.com/user-attachments/assets/4c13712c-6a1c-4e0d-a2f5-c56dcf00d1a3" />
+</p>
+
+#### 3. ESP8684-WROOM-02C 書き込み配線図
+<p align="center">
+<img width="60%" alt="3_RC24_ESP8684_Wiring_Diagram" src="https://github.com/user-attachments/assets/5139b2b0-2e5b-4734-ab87-48324bba2bdb" />
+</p>
+
+</details>
