@@ -163,10 +163,12 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 
 ---
 
-## 💻 Arduino IDE ボードマネージャー設定（ESP8684-WROOM-02C / ESP32-C2 用）
+### 💻 Arduino IDE ボードマネージャー設定（ESP8684-WROOM-02C / ESP32-C2 用）
 Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 
-※**ESP8684-WROOM-02C** の中身は **ESP32-C2** チップです。Arduino IDE の一覧に「ESP8684」という名前は出てこないため、必ず以下の設定を行ってください。
+※**ESP8684-WROOM-02C** の中身は **ESP32-C2** チップです。
+
+Arduino IDE の一覧に「ESP8684」という名前は出てこないため、必ず以下の設定を行ってください。
 
 <details>
 <summary><b>⚙️ ESP8684 (ESP32-C2) 用のボードマネージャー・書き込み設定を表示する</b></summary>
@@ -195,56 +197,69 @@ Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 
 ---
 
-## 🧪 ESP02改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+### 🧪 ESP02改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
-※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
+※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。
+
+安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
 
 <details>
 <summary><b>📐 ESP02改訂版 回路図・配線図（3点）を表示する / Click to view revised schematics</b></summary>
 
-### １．車体側（受信機 / BDY）換装用回路図
+#### １．車体側（受信機 / BDY）換装用回路図
+
 <p align="center">
 <img width="60%" alt="1_RC24_ESP02_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/2a4a3521-f442-4336-b181-231a85be27ff" />
 </p>
 
-### ２．コントローラー側（送信機 / CTR）換装用回路図
+#### ２．コントローラー側（送信機 / CTR）換装用回路図
+
 <p align="center">
 <img width="60%" alt="2_RC24_ESP02_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/b6c7231f-761f-4108-ab2a-bbd29d9f8e9d" />
 </p>
 
-### ３．ESP-WROOM-02 書き込み配線図
+#### ３．ESP-WROOM-02 書き込み配線図
+
 <p align="center">
 <img width="60%" alt="3_RC24_ESP02_Wiring_Diagram" src="https://github.com/user-attachments/assets/cbe83da1-9ead-4413-be4f-1a08a8e665ea" />
 </p>
 
 </details>
 ### 🧪 ESP02改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
 ESP-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂2版（`RC24_ESP02_REV2`）は、ハードウェア（回路・配線）は上記の改訂版（`RC24_ESP02_REV`）図面のまま、一切変更することなくそのまま使用できます。
 
 ---
 
-## 🧪 ESP8684-WROOM-02C (ESP32-C2) 版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+### 🧪 ESP8684-WROOM-02C (ESP32-C2) 版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
 ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 
-※現在フィールドテスト中のベータ版（ `RC24_ESP8684_BDY` / `RC24_ESP8684_CTR` ）用図面です。Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`115200`** を選択して書き込んでください。
+※現在フィールドテスト中のベータ版（ `RC24_ESP8684_BDY` / `RC24_ESP8684_CTR` ）用図面です。
+
+Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`115200`** を選択して書き込んでください。
 
 <details>
 <summary><b>📐 ESP8684版 回路図・配線図（3点）を表示する / Click to view ESP8684 schematics</b></summary>
 
 #### 1. 車体側（受信機 / BDY）換装用回路図
+
 <p align="center">
 <img width="60%" alt="1_RC24_ESP8684_BDY_Schematic" src="https://github.com/user-attachments/assets/3ff926b5-e0e5-433d-a59e-ca442908e425" />
 </p>
 
 #### 2. コントローラー側（送信機 / CTR）換装用回路図
+
 <p align="center">
 <img width="60%" alt="2_RC24_ESP8684_CTR_Schematic" src="https://github.com/user-attachments/assets/4c13712c-6a1c-4e0d-a2f5-c56dcf00d1a3" />
 </p>
 
 #### 3. ESP8684-WROOM-02C 書き込み配線図
+
 <p align="center">
 <img width="60%" alt="3_RC24_ESP8684_Wiring_Diagram" src="https://github.com/user-attachments/assets/5139b2b0-2e5b-4734-ab87-48324bba2bdb" />
 </p>
@@ -253,26 +268,31 @@ ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 
 ---
 
-## 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
 ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂版（ `RC24_ESP32C3_BDY_REV` / `RC24_ESP32C3_CTR_REV` ）用図面です。
+
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル開発者のブログから回路図をご参照ください。
 
 <details>
 <summary><b>📐 ESP32C3改訂版 回路図・配線図（3点）を表示する / Click to view ESP32C3 Revised schematics</b></summary>
 
 #### 1. 車体側（受信機 / BDY）換装用回路図
+
 <p align="center">
 <img width="60%" alt="1_RC24_ESP32C3_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/03341d0a-3f82-4b84-bdfe-22e5c081f13d" />
 </p>
 
 #### 2. コントローラー側（送信機 / CTR）換装用回路図
+
 <p align="center">
 <img width="60%" alt="2_RC24_ESP32C3_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/97af45ca-bed1-4bf4-a9f2-61930f86cff9" />
 </p>
 
 #### 3. ESP8684-WROOM-02C 書き込み配線図
+
 <p align="center">
 <img width="60%" alt="3_RC24_ESP32C3_Wiring_Diagram" src="https://github.com/user-attachments/assets/f8c5e331-ebaf-4cc5-a634-f01b23b4f059" />
 </p>
@@ -280,6 +300,7 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 </details>
 
 ### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+
 ESP32-C3-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂2版（ `RC24_ESP32C3_BDY_REV2` / `RC24_ESP32C3_CTR_REV2` ）は、ハードウェア（回路・配線）は上記の改訂版（`RC24_ESP32C3_REV`）図面のまま、一切変更することなくそのまま使用できます。
