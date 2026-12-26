@@ -193,6 +193,8 @@ Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
 
 </details>
 
+---
+
 ## 🧪 ESP02改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
@@ -249,6 +251,8 @@ ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 
 </details>
 
+---
+
 ## 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
@@ -260,17 +264,17 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 #### 1. 車体側（受信機 / BDY）換装用回路図
 <p align="center">
-
+<img width="60%" alt="1_RC24_ESP32C3_BDY_REV_Schematic" src="https://github.com/user-attachments/assets/03341d0a-3f82-4b84-bdfe-22e5c081f13d" />
 </p>
 
 #### 2. コントローラー側（送信機 / CTR）換装用回路図
 <p align="center">
-
+<img width="60%" alt="2_RC24_ESP32C3_CTR_REV_Schematic" src="https://github.com/user-attachments/assets/97af45ca-bed1-4bf4-a9f2-61930f86cff9" />
 </p>
 
 #### 3. ESP8684-WROOM-02C 書き込み配線図
 <p align="center">
-
+<img width="60%" alt="3_RC24_ESP32C3_Wiring_Diagram" src="https://github.com/user-attachments/assets/f8c5e331-ebaf-4cc5-a634-f01b23b4f059" />
 </p>
 
 </details>
