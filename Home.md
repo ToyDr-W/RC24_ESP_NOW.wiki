@@ -40,14 +40,16 @@ Welcome to the RC24_ESP_NOW wiki!
 | :--- | :--- |
 | `RC24NOW/` | ESP-02用のソースコード / ファームウェア (Source code & firmware for ESP-02) |
 | `RC24NOW32/` | ESP32-C3用のソースコード / ファームウェア (Source code & firmware for ESP32-C3) |
-| `Circuit_Schematic/` | 電子回路図データ (Circuit schematics & wiring diagrams) |
+| `RC24_ESP02_BDY_REV/` <br> `RC24_ESP02_CTR_REV/` | ESP-02改訂版（ベータ版）のソースコード (Revised beta firmware for ESP-02) |
+| `RC24_ESP32C3_BDY_REV/` <br> `RC24_ESP32C3_CTR_REV/` | ESP32-C3改訂版（ベータ版）のソースコード (Revised beta firmware for ESP32-C3) |
+| `RC24_ESP8684_BDY/` <br> `RC24_ESP8684_CTR/` | ESP8684-WROOM-02C用（ベータ版）のソースコード (Beta firmware for ESP8684-WROOM-02C) |
+| `Circuit_Schematic/` | 電子回路図・書き込み配線図データ (Circuit schematics & wiring diagrams) |
 | `PCB_Layout/` | 基板レイアウト（ユニバーサル基板） (Perfboard / PCB layouts) |
-| `ドキュメント/` | 部品データシートなどの参考資料 (Datasheets & reference documents) |
+| `ドキュメント/` (`document/`) | 調整マニュアル・ボード設定ガイド・部品データシート等の資料 (Adjustment manuals, setup guides & datasheets) |
 | `２．４ＧＨｚラジコン用ファームウェア（ＥＳＰ０２）画像/` | ESP-02に関する画像・写真素材 |
 | `２．４ＧＨｚラジコン用ファームウェア（ＥＳＰ３２－Ｃ３）画像/` | ESP32-C3に関する画像・写真素材 |
-| 他のファイル | プロジェクトのブログ関連、画像・資料 |
+| `他のファイル` (`Original_Document/`) | プロジェクトのブログ関連、画像・資料 |
 | `test_image/` | プロトタイプに関する画像・写真素材 |
-
 
 ---
 
