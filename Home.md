@@ -161,6 +161,39 @@ After selecting `esp8266` in the Boards Manager, configure the **Tools** menu as
 | **Erase Flash** | `Sketch + WiFi Settings` | Prevents connection issues caused by leftover Wi-Fi credentials |
 | **CPU Frequency** | `80 MHz` | Standard clock (power-saving and stable operation) |
 
+---
+
+## 💻 Arduino IDE ボードマネージャー設定（ESP8684-WROOM-02C / ESP32-C2 用）
+
+Arduino IDE Board Configuration for ESP8684-WROOM-02C (ESP32-C2)
+
+※**ESP8684-WROOM-02C** の中身は **ESP32-C2** チップです。Arduino IDE の一覧に「ESP8684」という名前は出てこないため、必ず以下の設定を行ってください。
+
+<details>
+<summary>▶ ⚙️ ESP8684 (ESP32-C2) 用のボードマネージャー・書き込み設定を表示する</summary>
+
+#### 1. 事前のパッケージ準備（初回のみ）
+1. Arduino IDE のメニューから **「ファイル」→「基本設定」** を開き、「追加のボードマネージャのURL」に以下が登録されていることを確認します。
+   ```text
+   https://github.io
+   ```
+2. **「ツール」→「ボード」→「ボードマネージャ」** を開き、`esp32`（by Espressif Systems）の **バージョン 3.0.0 以降** をインストールします（※古い v2.x 系では ESP32-C2 が選択できず、スケッチもコンパイルエラーになります）。
+
+#### 2. ツールメニューの推奨設定一覧
+書き込み前に、Arduino IDE 上部の **「ツール」** メニューを以下の通り設定してください。
+
+| 設定項目 | 設定値 | 備考・注意点 |
+| :--- | :--- | :--- |
+| **ボード (Board)** | **`ESP32C2 Dev Module`** | **【重要】**「ESP8684」ではなく「ESP32C2」を選択します |
+| **Upload Speed** | **`115200`** | 手作り書き込み基板や配線での通信エラーを防ぐため低速・安定に設定 |
+| **CPU Frequency** | **`120MHz (WiFi)`** | 標準設定（変更不要） |
+| **Flash Mode** | **`DIO`** | 標準設定（変更不要） |
+| **Flash Size** | **`2MB (16Mb)`** または **`4MB (32Mb)`** | お手持ちのモジュールの容量に合わせて選択（通常 2MB で動作可） |
+| **Partition Scheme** | **`Default` (または `Minimal SPIFFS`)** | プログラム領域が不足する場合は Minimal SPIFFS 等を選択 |
+| **USB CDC On Boot** | **`Disabled`** | 外付け USB-シリアル変換器（TXD/RXD）でシリアルモニタを見るため無効化 |
+
+</details>
+
 ## 🧪 ESP02改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
