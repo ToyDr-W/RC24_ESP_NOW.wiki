@@ -198,11 +198,9 @@ Arduino IDE の一覧に「ESP8684」という名前は出てこないため、�
 ---
 
 ### 🧪 ESP02改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
-
 ESP-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.1)
 
 ※現在フィールドテスト中の改訂版（`RC24_ESP02_REV`）用図面です。
-
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル回路図をご参照ください。
 
 <details>
@@ -236,11 +234,9 @@ ESP-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 ---
 
 ### 🧪 ESP8684-WROOM-02C (ESP32-C2) 版（v1.1.0-beta）回路図・書き込み配線図【検証中】
-
 ESP8684-WROOM-02C Schematics & Wiring Diagrams (v1.1.0-beta.2)
 
 ※現在フィールドテスト中のベータ版（ `RC24_ESP8684_BDY` / `RC24_ESP8684_CTR` ）用図面です。
-
 Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`115200`** を選択して書き込んでください。
 
 <details>
@@ -269,11 +265,9 @@ Arduino IDE ではボードに **`ESP32C2 Dev Module`** 、Upload Speed に **`1
 ---
 
 ### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂版（v1.1.0-beta）回路図・書き込み配線図【検証中】
-
 ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 ※現在フィールドテスト中の改訂版（ `RC24_ESP32C3_BDY_REV` / `RC24_ESP32C3_CTR_REV` ）用図面です。
-
 安定稼働実績のある従来版は、上の「参考文献・リンク」内のオリジナル開発者のブログから回路図をご参照ください。
 
 <details>
@@ -299,7 +293,7 @@ ESP32-C3-WROOM-02 Revised Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
 </details>
 
-### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
+#### 🧪 ESP32-C3-WROOM-02 (ESP32C3) 改訂2版（v1.1.0-beta）回路図・書き込み配線図【検証中】
 
 ESP32-C3-WROOM-02 Revised 2nd Schematics & Wiring Diagrams (v1.1.0-beta.3)
 
