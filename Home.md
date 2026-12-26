@@ -210,7 +210,7 @@ Arduino IDE の一覧に「ESP8684」という名前は出てこないため、�
 以下の手順で専用ライブラリを導入してください（詳細は `document/` 内の **[ESP8684_libs_Setup_Guide.pdf](https://github.com/ToyDr-W/RC24_ESP_NOW/blob/main/document/ESP8684_libs_Setup_Guide.pdf)** を参照）。
 
 1. **「ツール」→「ボード」→「ボードマネージャ」** を開き、`esp32`（by Espressif Systems）の **バージョン `3.3.12` 専用** をインストールします（※`3.2.1` など他バージョンでは `bootloader_dio_60m.elf does not exist` エラーになります）。
-2. 本リポジトリの **Releases ページ**（`https://github.com/ToyDr-W/RC24_ESP_NOW/releases`）からビルド済みライブラリ（`esp32c2-libs-3.3.12.zip`）をダウンロード・解凍します。
+2. 本リポジトリの[ **Releases ページ** ]（https://github.com/ToyDr-W/RC24_ESP_NOW/releases）からビルド済みライブラリ（`esp32c2-libs-3.3.12.zip`）をダウンロード・解凍します。
 3. 解凍した中身を `%LOCALAPPDATA%\Arduino15\packages\esp32\tools\esp32c2-libs\3.3.12` 直下に配置します。
 4. `%LOCALAPPDATA%\Arduino15\packages\esp32\hardware\esp32\3.3.12\boards.txt` を開き、`esp32c2.hide=true` の行頭に `#` を付けてコメントアウト（`# esp32c2.hide=true`）して保存します。
 
