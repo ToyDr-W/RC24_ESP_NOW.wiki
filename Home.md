@@ -146,6 +146,24 @@ Welcome to the RC24_ESP_NOW wiki!
 <img width="40%" alt="250922_RC24_BDY (2)" src="https://github.com/user-attachments/assets/ab47b118-2cfa-4d05-a44c-23b41224e521" />
 </p>
 
+### 📦 事前のボードパッケージ（ビルド済みライブラリ）準備【重要】
+
+ESP32-C3 / ESP8684 (ESP32-C2) や ESP-WROOM-02 用のスケッチをコンパイルするには、事前に Arduino IDE のボードマネージャーから各マイコン用のビルド済みライブラリ（コアパッケージ）をインストールしておく必要があります。
+
+#### 1. ESP32-C3 / ESP8684 (ESP32-C2) 用（`esp32` パッケージ）
+* **推奨バージョン**: **v3.2.1**（v3.0.0 以降が必要／※最新版でコンパイルエラーが出る場合は `3.2.1` を選択してください）
+* **公式リリースページ**: [espressif/arduino-esp32 Releases (GitHub)](https://github.com/espressif/arduino-esp32/releases "espressif arduino-esp32 releases")
+* **ボードマネージャー用URL**:
+  `https://github.io/arduino-esp32/package_esp32_index.json`
+
+#### 2. ESP-WROOM-02 用（`esp8266` パッケージ）
+* **推奨バージョン**: **v3.1.2** 以降
+* **公式リリースページ**: [esp8266/Arduino Releases (GitHub)](https://github.com/esp8266/Arduino/releases)
+* **ボードマネージャー用URL**:
+  `http://esp8266.com/stable/package_esp8266com_index.json`
+
+> 💡 **導入手順のヒント**: Arduino IDE のメニュー **「ファイル」→「基本設定」** の「追加のボードマネージャのURL」に上記URLを登録したあと、**「ツール」→「ボード」→「ボードマネージャ」** から検索してバージョンを指定しインストールしてください。
+
 ## 🛠 Arduino IDE ボード設定（ESP-WROOM-02-N4 用）
 
 ボードマネージャーで `esp8266` を選択後、**「ツール」メニュー**を以下のとおり設定して書き込んでください。
